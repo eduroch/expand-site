@@ -322,6 +322,8 @@ p { margin: 0 0 1em; }
 
   /* Mobile: formas decorativas não podem cobrir textos nem o botão do WhatsApp */
   .hero__shape, .sobre__shape { display: none; }
+  .hero { padding-top: calc(var(--header-h) + 76px); }
+  .hero::after { top: var(--header-h); width: 96px; height: 56px; background: linear-gradient(135deg, var(--green) 0 50%, transparent 50%); }
   .hero::before { background: linear-gradient(180deg, rgba(20,20,20,.82), rgba(20,20,20,.92)); }
   .hero__bg { opacity: .35; }
   .porque__shape-top { width: 110px; height: 110px; top: -55px; right: 24px; }
