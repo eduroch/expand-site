@@ -269,7 +269,8 @@ p { margin: 0 0 1em; }
   position: fixed; right: 22px; bottom: 22px; z-index: 90;
   width: 58px; height: 58px; border-radius: 50%;
   display: grid; place-items: center;
-  background: var(--green); box-shadow: 0 10px 25px rgba(0,0,0,.25);
+  background: var(--green); border: 3px solid var(--white);
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
   transition: transform .2s;
 }
 .whats-float:hover { transform: scale(1.08); }
@@ -318,6 +319,12 @@ p { margin: 0 0 1em; }
 
   .contato__inner { grid-template-columns: 1fr; gap: 3rem; }
   .compromisso__shape { width: 120px; height: 120px; top: auto; bottom: -60px; right: -40px; transform: none; }
+
+  /* Mobile: formas decorativas não podem cobrir textos nem o botão do WhatsApp */
+  .hero__shape, .sobre__shape { display: none; }
+  .hero::before { background: linear-gradient(180deg, rgba(20,20,20,.82), rgba(20,20,20,.92)); }
+  .hero__bg { opacity: .35; }
+  .porque__shape-top { width: 110px; height: 110px; top: -55px; right: 24px; }
 }
 
 @media (max-width: 600px) {
